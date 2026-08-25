@@ -1,0 +1,9 @@
+.git
+.claude
+evidence
+runner
+staging
+workspaces
+case_metadata
+private_oracles
+*.jsonl
