@@ -21,6 +21,7 @@ func (d *Dispenser) GunReturn(q *queue.Queue) {
 		q.Release(d.nozzle.current)
 	}
 	d.nozzle.current = ""
+	d.nozzle.latched = false
 }
 
 func (d *Dispenser) Latched() bool {
